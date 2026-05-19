@@ -7,9 +7,10 @@ frm.addEventListener("submit", (e) => {
 
   const produto = frm.inProduto.value;
   const preco = Number(frm.inPreco.value);
-
   const total = preco * 2;
+  const final = preco * 0.5;
+
 
   resp1.innerText = `${produto} - Promocao: leve 3 unidades`;
-  resp1.innerText = `O terceiro produto sai por 50%. Total: R$ ${total.toFixed(2)}`;
+  resp1.innerText = `O terceiro produto sai por 50%. Total: R$ ${final.toFixed(2)}`;
 });
