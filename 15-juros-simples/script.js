@@ -9,8 +9,8 @@ frm.addEventListener("submit", (e) => {
   const taxa = Number(frm.inTaxa.value);
   const tempo = Number(frm.inTempo.value);
 
-  const juros = capital * taxa * tempo;
-  const montante = capital + juros + juros;
+  const juros = capital * (taxa / 100) * tempo;
+  const montante = capital + juros;
 
   respJuros.innerText = `Juros: R$ ${juros.toFixed(2)}`;
   respMontante.innerText = `Montante: R$ ${montante.toFixed(2)}`;

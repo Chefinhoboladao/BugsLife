@@ -6,7 +6,9 @@ frm.addEventListener("submit", (e) => {
 
   const numero = Number(frm.inNumero.value);
 
-  for (let i = 0; i < 10; i++) {
-    resp.innerHTML += `${numero} x ${i} = ${numero * i}\n`;
+  resp.innerText = "";
+
+  for (let i = 1; i <= 10; i++) {
+    resp.innerText += `${numero} x ${i} = ${numero * i}\n`;
   }
 });

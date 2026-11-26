@@ -8,10 +8,10 @@ frm.addEventListener("submit", (e) => {
 
   const valor = Number(frm.inValor.value);
 
-  const notas100 = valor / 100;
+  const notas100 = Math.floor(valor / 100);
   let resto = valor % 100;
 
-  const notas50 = valor / 50;
+  const notas50 = Math.floor(resto / 50);
   resto = resto % 50;
 
   const notas10 = resto / 10;

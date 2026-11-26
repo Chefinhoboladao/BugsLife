@@ -49,9 +49,27 @@ git switch main
 - `15-juros-simples`
 - `16-par-ou-impar`
 
-Cada projeto possui 2 bugs intencionais, totalizando 32 tickets.
+Cada projeto foi proposto com 2 bugs intencionais, totalizando 32 tickets.
 
-## Arquivos do professor
+## Correções aplicadas
 
-- `TICKETS.md`: lista de tickets para distribuir aos alunos.
-- `GABARITO.md`: correções esperadas para consulta do professor.
+Repositório original: [haroldocurti/BugsLife](https://github.com/haroldocurti/BugsLife). As correções foram feitas com apoio de IA. A regra da revenda (50% de entrada) é uma suposição, pois o gabarito não faz parte do repositório.
+
+| App | Correção |
+| --- | --- |
+| [Cinema](01-cinema/index.html) | Minutos restantes com `%`; resultado no `h3` |
+| [Revenda](02-revenda/index.html) | Entrada de 50% e saldo em 12 parcelas |
+| [Restaurante por quilo](03-restaurante/index.html) | Gramas convertidas em kg; resultado no `h3` |
+| [Farmácia](04-farmacia/index.html) | Leva 2 e ganha o desconto dos centavos |
+| [Lan house](05-lanhouse/index.html) | Cobra cada período iniciado; mostra o valor total |
+| [Supermercado](06-supermercado/index.html) | Total de 2,5 unidades; mensagem no `h4` |
+| [Média do aluno](07-media-aluno/index.html) | Parênteses na média; 7 aprova |
+| [Temperatura](08-temperatura/index.html) | Aceita decimais; fórmula usa `+ 32` |
+| [Medidas](09-medidas/index.html) | Centímetros `× 100`; saídas na ordem certa |
+| [Adivinhação](10-adivinhacao/index.html) | Sorteio de 1 a 10; compara com a variável |
+| [IMC](11-imc/index.html) | Altura ao quadrado; faixa normal abaixo de 25 |
+| [Caixa eletrônico](12-caixa-eletronico/index.html) | Notas inteiras calculadas sobre o resto |
+| [Desconto](13-desconto-loja/index.html) | Percentual dividido por 100 e subtraído do preço |
+| [Tabuada](14-tabuada/index.html) | De 1 a 10, sem acumular resultados antigos |
+| [Juros simples](15-juros-simples/index.html) | Taxa dividida por 100; juros somados uma vez |
+| [Par ou ímpar](16-par-ou-impar/index.html) | Condição correta; dobro numérico |

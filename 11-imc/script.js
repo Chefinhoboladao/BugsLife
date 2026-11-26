@@ -8,13 +8,13 @@ frm.addEventListener("submit", (e) => {
   const peso = Number(frm.inPeso.value);
   const altura = Number(frm.inAltura.value);
 
-  const imc = peso / altura;
+  const imc = peso / (altura * altura);
 
   respImc.innerText = `IMC: ${imc.toFixed(2)}`;
 
   if (imc < 18.5) {
     respClassificacao.innerText = "Classificacao: abaixo do peso";
-  } else if (imc <= 24) {
+  } else if (imc < 25) {
     respClassificacao.innerText = "Classificacao: peso normal";
   } else {
     respClassificacao.innerText = "Classificacao: acima do peso";
